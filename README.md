@@ -1,12 +1,11 @@
-# Dylan-Almeida
-:computer: Full-Stack developer<br>
+# Dylan Almeida
+:computer: Full-Stack Developer
 
-<img src="https://logospng.org/download/linkedin/logo-linkedin-icon-1024.png" width="20"> My <a href="https://www.linkedin.com/in/dylan-almeida/">Linkedin</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylan-almeida/)
 
-
- - :mortar_board: Formation:<br>
-   <img src="https://res.cloudinary.com/crunchbase-production/image/upload/c_lpad,h_256,w_256,f_auto,q_auto:eco,dpr_1/v1507162903/qkpagi7sv8temclfcfjp.png"
-        width="24" alt="kenzie icon">Kenzie Academy Brazil - 2000h - 21/09/2021-21/09/2022
+- :mortar_board: **Education:**
+  - **Wyden** — B.Sc. in Computer Science *(Aug 2025 – Present)*
+  - **Kenzie Academy Brasil** — Full-Stack Web Development, 2000h *(Sep 2021 – Sep 2022)*
     
     <br></br>
 
