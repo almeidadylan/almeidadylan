@@ -2,6 +2,7 @@
 :computer: Full-Stack Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dylan-almeida/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0077B5?style=flat)](https://almeidadylan.com.br)
 
 - :mortar_board: **Education:**
   - **Wyden** — B.Sc. in Computer Science *(Aug 2025 – Present)*
